@@ -1,7 +1,7 @@
 class brazorobotico{
 private:
 	double x,y,z;
-	bool sujeatandoObjeto;
+	bool sujetandoObjeto;
 
 public:
 	//constructor
